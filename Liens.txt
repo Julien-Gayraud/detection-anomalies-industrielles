@@ -1,0 +1,3 @@
+Origine de la base de donnée : https://autovi.utc.fr/download_fr.html
+
+Source de code similaires (projet avec utc similaire au notre) : https://www.mvtec.com/company/research/datasets/mvtec-ad
